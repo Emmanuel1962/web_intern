@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- LEGEND IS TO CATERGORIES EACH FIELDSET-->
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Personal information</legend>
+            <p>
+                <label for="name">Name</label>
+                <input type="text" id="name">
+            </p>
+            <p>
+                <label for="age">Age</label>
+                <input type="text" id="age">
+            </p>
+            <p>
+                <!-- selected means you have to select it yourself
+                 while disabled means you cant choose that empty space-->
+                <label for="state">State</label>
+                <select name="" id="state">
+                    <option required value="" selected disabled> Select State</option>
+                    <option value="Enugu">Enugu</option>
+                    <option value="Lagos">Lagos</option>
+                    <option value="Rivers">Rivers</option>
+                    <option value="Abuja">Abuja</option>
+                </select>
+            </p>
+
+
+            <!-- two things cannot have the same id
+             datalist means the user can type anything he/she wants
+             what would be inside your list would be the id for your datalist -->
+            <input type="text" list="states">
+            <datalist id="states">
+
+                <option value="Enugu">Enugu</option>
+                <option value="Lagos">Lagos</option>
+                <option value="Rivers">Rivers</option>
+                <option value="Abuja">Abuja</option>
+            </datalist>
+
+        </fieldset>
+    </form>
+</body>
+
+</html>

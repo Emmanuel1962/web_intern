@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- When giving an id dont use space, use hyphen(-)
+    the input must have an id so that the browser would know that first name has that box 
+what ever you put as the id would be the same as the one you used for the for"" in label      
+label is the text
+
+    input is the box
+    paragraphs are block element
+    -->
+    <h1>Form</h1>
+    <!-- action "" is where the form would be submitted to, if you have a backend you can put the link there.
+     if you had a link you want to submit it to you can drop it there
+     required is for making sure the user fills up that particular feild/input before submitting
+     minlenght- minimum amount of words you can type
+     maxlenght - maximum amount of words you can type
+     for number use min and max
+     -->
+    <form action="">
+        <p>
+            <label for="Firstname">Firstname</label>
+            <input type="text" id="Firstname" minlength="4" required maxlength="19">
+        </p>
+        <p>
+            <label for="Last-name">Lastname</label>
+            <input type="text" id="Last-name">
+        </p>
+        <p>
+            <label for="Middle-name">Middlename</label>
+            <input type="text" id="Middle-name">
+        </p>
+        <p>
+            <label for="Age">Age</label>
+            <input type="number" id="Age" min="3" max="18">
+
+        </p>
+
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email">
+
+        </p>
+        <p>
+            <label for="Pass-word">Password</label>
+            <input type="password" id="Pass-word">
+
+        </p>
+        <p>
+            <!-- select has options
+             name is for backend, but for now no backend -->
+            <label for="state">State</label>
+            <select name="" id="state">
+                <option value="Enugu">Enugu</option>
+                <option value="Lagos">Lagos</option>
+                <option value="Rivers">Rivers</option>
+                <option value="Abuja">Abuja</option>
+            </select>
+        </p>
+        <button>Submit</button>
+    </form>
+</body>
+
+</html>
